@@ -1,0 +1,35 @@
+{
+  "name": "pstack-agy",
+  "version": "0.15.51",
+  "description": "pstack engineering workflows, Agent Skills, and custom subagents for Antigravity.",
+  "type": "module",
+  "keywords": [
+    "pstack",
+    "agent-skills",
+    "coding-agent",
+    "developer-workflow",
+    "engineering-workflow",
+    "code-review",
+    "debugging",
+    "refactoring",
+    "tdd",
+    "verification",
+    "orchestration",
+    "antigravity",
+    "agy",
+    "workflow",
+    "subagents"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/weiihann/pstack-agy.git"
+  },
+  "scripts": {
+    "verify": "node scripts/verify.mjs",
+    "validate:plugin": "agy plugin validate --strict .",
+    "test:sync": "node --test scripts/sync-upstream.test.mjs",
+    "sync:check": "node scripts/sync-upstream.mjs --check",
+    "sync:apply": "node scripts/sync-upstream.mjs --apply"
+  }
+}

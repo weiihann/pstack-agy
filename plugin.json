@@ -1,0 +1,31 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "pstack-agy",
+  "displayName": "pstack",
+  "version": "0.15.51",
+  "description": "Rigorous engineering workflows, principles, playbooks, and custom subagents adapted from pstack for Antigravity.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "/poteto-mode plan and implement a change with end-to-end verification",
+    "/setup-pstack configure pstack subagent model tiers for this project",
+    "/poteto-help help me pick the right pstack workflow"
+  ],
+  "author": {
+    "name": "weiihann",
+    "url": "https://github.com/weiihann"
+  },
+  "homepage": "https://github.com/weiihann/pstack-agy",
+  "repository": "https://github.com/weiihann/pstack-agy",
+  "license": "MIT",
+  "keywords": [
+    "pstack",
+    "poteto-mode",
+    "agent-skills",
+    "workflow",
+    "engineering-workflow",
+    "code-review",
+    "verification",
+    "subagents",
+    "antigravity"
+  ]
+}
